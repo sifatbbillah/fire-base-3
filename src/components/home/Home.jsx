@@ -1,11 +1,17 @@
-import React from 'react';
+// import React from 'react';
+// import { AuthContext } from '../../context/AuthContext/AuthContext';
+// import { use } from 'react';
 
-const Home = () => {
-    return (
-        <div>
-            
-        </div>
-    );
-};
+// const Home = () => {
+// const authInfo = use (AuthContext)
+// console.log(authInfo);
 
-export default Home;
+
+//     return (
+//         <div>
+//             <h2>this is home </h2>
+//         </div>
+//     );
+// };
+
+// export default Home;
